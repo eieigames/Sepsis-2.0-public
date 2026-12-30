@@ -8,17 +8,22 @@ Also, there is a discussion board that can be used for topics far or near concer
 
 ## Project size
 
-as of 27.11.2026 'cloc' says:
+version 1.1.1, the first to be published on Google Play has 33.6k lines of Typescript in the frontend and the backend for leaderboards etc. have 2.3k lines of Python.
+
+Including the optimizers, SQL utilities and some other non-strict building blocks for the game, `cloc` says:
 
 ```
-github.com/AlDanial/cloc v 2.12  T=0.54 s (596.6 files/s, 71923.6 lines/s)
+github.com/AlDanial/cloc v 2.12  T=1.21 s (307.3 files/s, 37804.7 lines/s)
 -------------------------------------------------------------------------------
 Language                     files          blank        comment           code
 -------------------------------------------------------------------------------
-TypeScript                     300           4723           2259          30662
-Python                          25            282            187           1069
+TypeScript                     333           5145           2466          34873
+Python                          32            566            281           2333
+JavaScript                       3              5             16             50
+SQL                              1              3              5             11
+DOS Batch                        3              3              2              8
 -------------------------------------------------------------------------------
-SUM:                           325           5005           2446          31731
+SUM:                           372           5722           2770          37275
 -------------------------------------------------------------------------------
 ```
 
