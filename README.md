@@ -3,36 +3,44 @@
 Public discussion board and information about the Sepsis 2.0 mobile game
 
 This repository allows You to post issues about the software; bugs, feature requests, whatever.
+[>> Issues](https://github.com/eieigames/Sepsis-2.0-public/issues)
 
 Also, there is a discussion board that can be used for topics far or near concerning the game
+[>> Discussion board](https://github.com/eieigames/Sepsis-2.0-public/discussions)
 
-## Project size
 
-version 1.1.1, the first to be published on Google Play has 33.6k lines of Typescript in the frontend and the backend for leaderboards etc. have 2.3k lines of Python.
+## About the project
 
-Including the optimizers, SQL utilities, documentation and some other non-strict building blocks for the game, `cloc` says:
+The project started as a project work for *Helsinki University* [**Fullstack Open** -course](https://fullstackopen.com/), which I cannot praise enough; I had been doing stuff with Python, ML and LLM's but the **Fullstackopen** really re-ignited my love and drive for programming again.
 
-```
-github.com/AlDanial/cloc v 2.12  T=0.73 s (573.9 files/s, 67295.5 lines/s)
--------------------------------------------------------------------------------
-Language                     files          blank        comment           code
--------------------------------------------------------------------------------
-TypeScript                     333           5145           2466          34873
-Python                          32            566            281           2333
-Markdown                        18            509              0           2061
-JSON                             8              0              0            278
-CSV                              1              0              0            239
-YAML                             3             19              9             80
-reStructuredText                11              6              0             77
-JavaScript                       3              5             16             50
-TOML                             2              6             14             30
-Text                             2              0              0             14
-SQL                              1              3              5             11
-Dockerfile                       1              6              0              9
-DOS Batch                        3              3              2              8
-INI                              1              0              0              6
--------------------------------------------------------------------------------
-SUM:                           419           6268           2793          40069
--------------------------------------------------------------------------------
-```
+At first I was not sure what I thought of JavaScript altogether after years of python and TypeScript course especially rubbed me in whirly ways. However, as the project work was finally relevant, I thought I will combine my two weak spots, mobile developement and TypeScript and try to finish something with that.
+
+I eventually decided to make a game, a sequel to one of my games from the 1990's, as my brother had insisted on this for several years. Initially, would have wanted to expand my projects on adventure games implemented with LLMs, but this is where I was headed anyhow.
+
+The **Sepsis 1.0** from the 1990's is probably lost in the bitverse; at least I don't have it and probably if it would emerge from somewhere, it would be hard to run; it was written in Borland's *Turbo Pascal 5.0* (or 5.5??) and it relied on graphics with straight interaction with video card memory. But, the game was in memory anyhow; the player plays as the bacteria and tries to succumb the patient to a microbial invasion. The homunculus representing the game progress and user actions were there; the two-dimensional battle is a totally new feature. Anyhow, the game was quite simple, I bet it was hardly over 1000 lines of code. Alas, as the source code is lost in time, we will never know.
+
+I really hope you enjoy **Sepsis 2.0**; I know it is not an easy game and I am not sure if everyone enjoys discovering the game mechamics as part of actual "game", but I think this grasps the original essence of the original Sepsis and perhaps also the feel and mood of last millenium games. Anyhow, I am sincerely sorry, if the game does not meet your expecations and leaves you disappointed.
+
+## Tech
+
+Originally, the project needed to be "full stack", thus I added the high score leaderboards, backend and the database; the game itself is totally agnostic about the existence of internet *per se* and can be played without that.
+
+The actual game or frontend is made using TypeScript within Expo framework. My great thanks to fullstackopen course for introducing me this wonderful tool! And special thanks for everyone in **expo.dev** who have made this amazing technology available and fairly even a free tier for beginning solo developers that can utilize your cloud resources!
+
+I use React Native Paper for UI elements, thank you also for the crew there making this available!
+
+The backend is all Python. Without more elaborate thanks to particular frameworks and tools used in this particular project, I am grateful for everyone contributing to the python ecosphere. My opinion is, that this and everything done with it is the pinnacle of human achievements.
+
+The backend operates on Fly.io and uses Neon.tech database. In the earlier phases of my career, thank you for both sustaining me with a free tier service, so I have been able to learn the technology.
+
+Lastly, the game depends on Google's infrastructure; Google Cloud is used both for CI/CD pipeline and Google Integrity API. Google Play has provided a path for me to publish my game to others and also, the verification with Integrity API;
+During the closed tests, it took only couple of days until one skillful tester could hack the minimal securities concerning high scores and game results; It did not take me long to realize how useless the high scores are without certainty that they are authentic. It took me a couple of hundred lines of code, but now the game results from frontend are verified by Google Integrity API.
+
+## Changelog
+
+Please check [CHANGELOG.md](CHANGELOG.md)
+
+## Further info
+
+You can find some concrete numbers about the project in [PROJECT_IN_NUMBERS.md](PROJECT_IN_NUMBERS.md)
 
